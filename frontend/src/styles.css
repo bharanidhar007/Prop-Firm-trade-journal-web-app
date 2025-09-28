@@ -1,0 +1,4 @@
+body{ font-family: Arial, sans-serif; margin:0; padding:0; }
+#root{ padding:16px; max-width:1100px; margin:0 auto; }
+nav{ margin-bottom:12px; }
+@media (max-width:600px){ #root{ padding:10px; } h2{ font-size:18px } }
